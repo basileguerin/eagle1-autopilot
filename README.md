@@ -14,7 +14,7 @@ Agent **DQN** (Stable-Baselines3) qui pose le module lunaire Eagle-1 **précisé
 
 Objectif de la mission : **≥ 200 de moyenne sur 100 épisodes** ✅
 
-Une vidéo de 23 s (3 atterrissages consécutifs) est disponible dans [`videos/eagle1_atterrissages.mp4`](videos/eagle1_atterrissages.mp4).
+Une vidéo de 26 s (3 atterrissages consécutifs, récompense affichée à l'écran) est disponible dans [`videos/eagle1_atterrissages.mp4`](videos/eagle1_atterrissages.mp4).
 
 ## Démarche
 
