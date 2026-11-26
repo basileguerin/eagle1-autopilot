@@ -1,0 +1,19 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# Fichiers de travail personnels (non publiés)
+CLAUDE.md
+notes.txt
+memo_protocole_dqn.txt
+tableau_hyperparametres_dqn.png
+
+# Artefacts régénérables
+notebooks/logs/
+notebooks/models/*.zip
+notebooks/dqn_lunarlander_baseline.zip
+exercices/logs/
+videos/episodes/
