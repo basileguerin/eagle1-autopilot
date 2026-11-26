@@ -34,8 +34,8 @@ VIDEO_FPS = 50          # vitesse réelle de LunarLander (metadata["render_fps"]
 SUCCESS_THRESHOLD = 200  # critère du brief
 
 agent: LanderAgent | None = None
-# Générateur de graines PROPRE à l'API : DQN.load() réinitialise le générateur global de
-# NumPy avec la graine d'entraînement (42), ce qui rendrait les graines « aléatoires »
+# Générateur de seeds PROPRE à l'API : DQN.load() réinitialise le générateur global de
+# NumPy avec la seed d'entraînement (42), ce qui rendrait les seeds « aléatoires »
 # identiques à chaque redémarrage du serveur.
 seed_rng = np.random.default_rng()
 
@@ -68,7 +68,7 @@ class Decision(BaseModel):
 
 
 class EpisodeRequest(BaseModel):
-    seed: int | None = Field(None, description="Graine de l'environnement (aléatoire si absente)")
+    seed: int | None = Field(None, description="Seed de l'environnement (aléatoire si absente)")
     record_video: bool = True
 
 

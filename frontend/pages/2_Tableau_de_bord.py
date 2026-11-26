@@ -25,7 +25,7 @@ def load_history() -> tuple[pd.DataFrame, pd.DataFrame]:
 with st.sidebar:
     st.header("Lancer des parties")
     n_runs = int(st.number_input("Nombre de parties", min_value=1, max_value=500, value=100, step=10))
-    st.caption("Parties jouées par l'API, sans vidéo, avec une graine aléatoire.")
+    st.caption("Parties jouées par l'API, sans vidéo, avec une seed aléatoire.")
     if st.button("Lancer", type="primary", width="stretch"):
         progress = st.progress(0.0)
         try:

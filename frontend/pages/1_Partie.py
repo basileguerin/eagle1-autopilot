@@ -14,9 +14,9 @@ st.title("Partie jouée par le pilote automatique")
 # --- Paramètres de la partie ---
 with st.sidebar:
     st.header("Nouvelle partie")
-    random_seed = st.checkbox("Graine aléatoire", value=True)
-    seed = None if random_seed else int(st.number_input("Graine", min_value=0, value=42, step=1))
-    st.caption("Même graine = même partie : l'agent est déterministe.")
+    random_seed = st.checkbox("Seed aléatoire", value=True)
+    seed = None if random_seed else int(st.number_input("Seed", min_value=0, value=42, step=1))
+    st.caption("Même seed = même partie : l'agent est déterministe.")
     launch = st.button("Lancer une partie", type="primary", width="stretch")
 
 if launch:
@@ -39,4 +39,4 @@ st.video(st.session_state["video"], format="video/mp4")
 
 OUTCOME_ICONS = {"atterrissage": "✅", "crash": "💥", "temps écoulé": "⏱️"}
 st.caption(f"{OUTCOME_ICONS.get(result['outcome'], '')} {result['outcome']} · "
-           f"récompense {result['total_reward']:.1f} · {result['length']} pas · graine {result['seed']}")
+           f"récompense {result['total_reward']:.1f} · {result['length']} pas · seed {result['seed']}")

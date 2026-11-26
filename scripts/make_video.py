@@ -4,7 +4,7 @@ Lancement (depuis la racine du projet) :
     python -m scripts.make_video
 
 Méthode :
-1. Sélection : on joue les graines 0, 1, 2… SANS rendu (rapide) et on retient les
+1. Sélection : on joue les seeds 0, 1, 2… SANS rendu (rapide) et on retient les
    atterrissages réussis (récompense ≥ 200) jusqu'à totaliser 20 à 30 s de vol.
 2. Enregistrement : chaque épisode retenu est rejoué avec gymnasium.wrappers.RecordVideo,
    qui écrit UN fichier par épisode (≈ 400 images en mémoire au maximum, pas 1 250).
@@ -13,7 +13,7 @@ Méthode :
 La récompense cumulée est incrustée sur chaque image (wrapper RewardOverlay, placé sous
 RecordVideo), et l'image finale de chaque atterrissage reste affichée 1 s pour lire le score.
 
-L'agent étant déterministe, rejouer une graine redonne exactement le même épisode.
+L'agent étant déterministe, rejouer une seed redonne exactement le même épisode.
 """
 import tempfile
 from pathlib import Path
@@ -117,7 +117,7 @@ def main() -> None:
 
     selected = select_episodes(agent)
     for seed, reward, steps in selected:
-        print(f"graine {seed:3d} : récompense {reward:6.1f}, {steps} pas ({steps / FPS:.1f} s)")
+        print(f"seed {seed:3d} : récompense {reward:6.1f}, {steps} pas ({steps / FPS:.1f} s)")
 
     with tempfile.TemporaryDirectory() as tmp:
         clips = []

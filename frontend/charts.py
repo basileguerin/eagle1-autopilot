@@ -26,7 +26,7 @@ SUCCESS_THRESHOLD = 200
 _EPISODE_TOOLTIP = [
     alt.Tooltip("numero:Q", title="partie n°"), alt.Tooltip("total_reward:Q", title="récompense", format=".1f"),
     alt.Tooltip("outcome:N", title="issue"), alt.Tooltip("length:Q", title="pas"),
-    alt.Tooltip("main_engine_steps:Q", title="moteur principal (pas)"), alt.Tooltip("seed:Q", title="graine"),
+    alt.Tooltip("main_engine_steps:Q", title="moteur principal (pas)"), alt.Tooltip("seed:Q", title="seed"),
 ]
 
 
