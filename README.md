@@ -74,7 +74,8 @@ frontend/     interface Streamlit : page Partie (GUI) et page Tableau de bord
 scripts/      génération de la vidéo (RecordVideo)
 models/       modèle final utilisé par l'API
 notebooks/    notebook du projet (exploration, optimisation, déploiement)
-data/         historique des parties jouées par l'API
+              + data/ : copie figée des 100 parties analysées en section 3.4
+data/         historique des parties jouées par l'API (créé au lancement, non versionné)
 videos/       vidéo livrable
 exercices/    exercices préparatoires (CartPole, FrozenLake, DQN)
 ```

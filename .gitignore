@@ -12,6 +12,8 @@ memo_protocole_dqn.txt
 tableau_hyperparametres_dqn.png
 
 # Artefacts régénérables
+# historique de l'API, modifié à chaque partie jouée
+/data/
 notebooks/logs/
 notebooks/models/*.zip
 notebooks/dqn_lunarlander_baseline.zip
